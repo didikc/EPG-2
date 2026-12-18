@@ -76,10 +76,11 @@
 <channel id="TVRI.id@SD"><display-name>TVRI</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png"/></channel>
 <channel id="WION.in@SD"><display-name>Wion TV</display-name><icon src="https://dtil.tmsimg.com/assets/s144087_ld_h15_aa.png?lock=720x540"/></channel>
 <programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="ANTV.id@SD"><title lang="id">Lanjutan Garis Tangan</title></programme>
+<programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
 <programme start="20261217193000 +0000" stop="20261217203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261217203000 +0000" stop="20261217213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20261217203000 +0000" stop="20261217220000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
 <programme start="20261217213000 +0000" stop="20261217230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati Ke Hati Bersama Mamah Dedeh</title></programme>
+<programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati Ke Hati Bersama Mamah Dedeh</title></programme>
 <programme start="20261217230000 +0000" stop="20261218023000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
 <programme start="20261218023000 +0000" stop="20261218060000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
 <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="ANTV.id@SD"><title lang="id">Mannat</title></programme>
@@ -88,10 +89,11 @@
 <programme start="20261218101500 +0000" stop="20261218121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
 <programme start="20261218121500 +0000" stop="20261218131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit Of Jade</title></programme>
 <programme start="20261218131500 +0000" stop="20261218143000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Suzanna</title></programme>
-<programme start="20261218143000 +0000" stop="20261218163000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
-<programme start="20261218163000 +0000" stop="20261218180000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Horor</title></programme>
-<programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="ANTV.id@SD"><title lang="id">Lanjutan Garis Tangan</title></programme>
+<programme start="20261218143000 +0000" stop="20261218150000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
+<programme start="20261218150000 +0000" stop="20261218163000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
+<programme start="20261218163000 +0000" stop="20261218183000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Horor</title></programme>
+<programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
+<programme start="20261218190000 +0000" stop="20261218193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
 <programme start="20261218193000 +0000" stop="20261218210000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
 <programme start="20261218210000 +0000" stop="20261218220000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
 <programme start="20261218220000 +0000" stop="20261218230000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
@@ -119,8 +121,9 @@
 <programme start="20261220083000 +0000" stop="20261220101500 +0000" channel="ANTV.id@SD"><title lang="id">Sayali</title></programme>
 <programme start="20261220101500 +0000" stop="20261220121500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Laga Klasik</title></programme>
 <programme start="20261220121500 +0000" stop="20261220131500 +0000" channel="ANTV.id@SD"><title lang="id">Pursuit Of Jade</title></programme>
-<programme start="20261220131500 +0000" stop="20261220150000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Horor</title></programme>
-<programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261220131500 +0000" stop="20261220143000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Horor</title></programme>
+<programme start="20261220143000 +0000" stop="20261220163000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood</title></programme>
+<programme start="20261220163000 +0000" stop="20261220183000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Horor</title></programme>
 <programme start="20261217170000 +0000" stop="20261217183000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Catatan Bodyguard Si Boy</title></programme>
 <programme start="20261217183000 +0000" stop="20261217200000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Desa Kosong</title></programme>
 <programme start="20261217200000 +0000" stop="20261217213000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Bacaan Al-Quran Habibah</title></programme>
@@ -241,46 +244,69 @@
 <programme start="20261218200000 +0000" stop="20261218203000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
 <programme start="20261218203000 +0000" stop="20261218210000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
 <programme start="20261218210000 +0000" stop="20261218230000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Closing Bell</title></programme>
-<programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Evening Up</title></programme>
-<programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261218230000 +0000" stop="20261219003000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Evening Up</title></programme>
 <programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261219010000 +0000" stop="20261219030000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box - Live</title></programme>
-<programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Profit - Live</title></programme>
-<programme start="20261219040000 +0000" stop="20261219043000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Digital Financial 2026</title></programme>
-<programme start="20261219043000 +0000" stop="20261219045500 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
-<programme start="20261219045500 +0000" stop="20261219063000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Power Lunch - Live</title></programme>
-<programme start="20261219063000 +0000" stop="20261219090500 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Financial Forum 2026 - Live</title></programme>
-<programme start="20261219090500 +0000" stop="20261219100000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Closing Bell - Live</title></programme>
-<programme start="20261219100000 +0000" stop="20261219113000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Evening Up - Live</title></programme>
+<programme start="20261219010000 +0000" stop="20261219023000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box</title></programme>
+<programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261219030000 +0000" stop="20261219050000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Profit</title></programme>
+<programme start="20261219050000 +0000" stop="20261219070000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Power Lunch</title></programme>
+<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261219080000 +0000" stop="20261219100000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Closing Bell</title></programme>
+<programme start="20261219100000 +0000" stop="20261219113000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Evening Up</title></programme>
 <programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261219120000 +0000" stop="20261219140000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box</title></programme>
-<programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Profit</title></programme>
-<programme start="20261219150000 +0000" stop="20261219163000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Power Lunch</title></programme>
-<programme start="20261219163000 +0000" stop="20261219190000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Financial Forum 2026</title></programme>
-<programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">A Minute Insight</title></programme>
-<programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Digital Financial 2026</title></programme>
+<programme start="20261219120000 +0000" stop="20261219123000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261219123000 +0000" stop="20261219130000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261219130000 +0000" stop="20261219133000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261219150000 +0000" stop="20261219153000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261219153000 +0000" stop="20261219160000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261219160000 +0000" stop="20261219163000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261219170000 +0000" stop="20261219173000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Insight</title></programme>
+<programme start="20261219173000 +0000" stop="20261219180000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Insight</title></programme>
+<programme start="20261219180000 +0000" stop="20261219183000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Insight</title></programme>
+<programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Insight</title></programme>
+<programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Insight</title></programme>
+<programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261219203000 +0000" stop="20261219213000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
 <programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
-<programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Closing Bell</title></programme>
-<programme start="20261219230000 +0000" stop="20261220003000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Evening Up</title></programme>
+<programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
 <programme start="20261220003000 +0000" stop="20261220010000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261220010000 +0000" stop="20261220025000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box - Live</title></programme>
-<programme start="20261220025000 +0000" stop="20261220033000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
-<programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
-<programme start="20261220040000 +0000" stop="20261220045500 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Profit - Live</title></programme>
-<programme start="20261220045500 +0000" stop="20261220070000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Power Lunch - Live</title></programme>
-<programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
-<programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Legal Money</title></programme>
-<programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Closing Bell - Live</title></programme>
+<programme start="20261220010000 +0000" stop="20261220020000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">BRI Wealth Dialogues 2026</title></programme>
+<programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Telco Insight</title></programme>
+<programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
+<programme start="20261220053000 +0000" stop="20261220060000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
+<programme start="20261220060000 +0000" stop="20261220063000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Money Talks</title></programme>
+<programme start="20261220063000 +0000" stop="20261220070000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Money Talks</title></programme>
+<programme start="20261220070000 +0000" stop="20261220073000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Money Talks</title></programme>
+<programme start="20261220073000 +0000" stop="20261220080000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Mining Zone</title></programme>
+<programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">BRI Wealth Dialogues 2026</title></programme>
+<programme start="20261220090000 +0000" stop="20261220100000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">BRI Wealth Dialogues 2026</title></programme>
 <programme start="20261220100000 +0000" stop="20261220103000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
-<programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
-<programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
+<programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
 <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
-<programme start="20261220123000 +0000" stop="20261220143000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Apresiasi Pemerintah Daerah Berprestasi 2026 - Live</title></programme>
-<programme start="20261220143000 +0000" stop="20261220163000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box</title></programme>
-<programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20261220120000 +0000" stop="20261220123000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261220123000 +0000" stop="20261220130000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261220130000 +0000" stop="20261220133000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20261220140000 +0000" stop="20261220143000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20261220160000 +0000" stop="20261220163000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
 <programme start="20261217171500 +0000" stop="20261217174500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Malam</title></programme>
 <programme start="20261217174500 +0000" stop="20261217190000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Hour</title></programme>
 <programme start="20261217190000 +0000" stop="20261217201500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Newsroom</title></programme>
@@ -948,7 +974,7 @@
 <programme start="20261219193000 +0000" stop="20261219201500 +0000" channel="Trans7.id@SD"><title lang="id">On The Spot</title></programme>
 <programme start="20261219201500 +0000" stop="20261219210000 +0000" channel="Trans7.id@SD"><title lang="id">LOL Comediha!</title></programme>
 <programme start="20261219210000 +0000" stop="20261219214500 +0000" channel="Trans7.id@SD"><title lang="id">Apa Kata Dunia</title></programme>
-<programme start="20261219214500 +0000" stop="20261219223000 +0000" channel="Trans7.id@SD"><title lang="id">Pesantrend</title></programme>
+<programme start="20261219214500 +0000" stop="20261219223000 +0000" channel="Trans7.id@SD"><title lang="id">Jalur Langit</title></programme>
 <programme start="20261219223000 +0000" stop="20261219233000 +0000" channel="Trans7.id@SD"><title lang="id">Redaksi Pagi Akhir Pekan</title></programme>
 <programme start="20261219233000 +0000" stop="20261220003000 +0000" channel="Trans7.id@SD"><title lang="id">Spotlite</title></programme>
 <programme start="20261220003000 +0000" stop="20261220013000 +0000" channel="Trans7.id@SD"><title lang="id">Selebrita Pagi On The Weekend</title></programme>
@@ -956,7 +982,7 @@
 <programme start="20261220021500 +0000" stop="20261220031500 +0000" channel="Trans7.id@SD"><title lang="id">Heits Abis</title></programme>
 <programme start="20261220031500 +0000" stop="20261220041500 +0000" channel="Trans7.id@SD"><title lang="id">Obrolan Tiap Waktu</title></programme>
 <programme start="20261220041500 +0000" stop="20261220050000 +0000" channel="Trans7.id@SD"><title lang="id">Enaknya Mantul</title></programme>
-<programme start="20261220050000 +0000" stop="20261220054500 +0000" channel="Trans7.id@SD"><title lang="id">Jejak Petualangan</title></programme>
+<programme start="20261220050000 +0000" stop="20261220054500 +0000" channel="Trans7.id@SD"><title lang="id">Jejak Petualang</title></programme>
 <programme start="20261220054500 +0000" stop="20261220063000 +0000" channel="Trans7.id@SD"><title lang="id">The Explorer</title></programme>
 <programme start="20261220063000 +0000" stop="20261220071500 +0000" channel="Trans7.id@SD"><title lang="id">Mancing Mania Strike Back</title></programme>
 <programme start="20261220071500 +0000" stop="20261220081500 +0000" channel="Trans7.id@SD"><title lang="id">Redaksi Akhir Pekan</title></programme>
@@ -969,7 +995,7 @@
 <programme start="20261220130000 +0000" stop="20261220143000 +0000" channel="Trans7.id@SD"><title lang="id">Arisan</title></programme>
 <programme start="20261220143000 +0000" stop="20261220154500 +0000" channel="Trans7.id@SD"><title lang="id">BTS</title></programme>
 <programme start="20261220154500 +0000" stop="20261220163000 +0000" channel="Trans7.id@SD"><title lang="id">The Police</title></programme>
-<programme start="20261220163000 +0000" stop="20261220183000 +0000" channel="Trans7.id@SD"><title lang="id">Misteri Dunia</title></programme>
+<programme start="20261220163000 +0000" stop="20261220181500 +0000" channel="Trans7.id@SD"><title lang="id">Theater</title></programme>
 <programme start="20261217172000 +0000" stop="20261217182000 +0000" channel="TransTV.id@SD"><title lang="id">Pondok Pak Cus</title></programme>
 <programme start="20261217182000 +0000" stop="20261217193000 +0000" channel="TransTV.id@SD"><title lang="id">86 The Series</title></programme>
 <programme start="20261217193000 +0000" stop="20261217213000 +0000" channel="TransTV.id@SD"><title lang="id">FTV</title></programme>
