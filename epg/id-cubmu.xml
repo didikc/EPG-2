@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261231">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20270101">
 <channel id="185"><display-name>Movies News</display-name></channel>
 <channel id="203"><display-name>Golf Plus ID</display-name></channel>
 <channel id="205"><display-name>Knowledge+</display-name></channel>
@@ -75,21 +75,6 @@
 <channel id="tvOne.id@SD"><display-name>TVOne</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvOne_2023.svg/960px-TvOne_2023.svg.png"/></channel>
 <channel id="TVRI.id@SD"><display-name>TVRI</display-name><icon src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/TVRILogo2019.svg/960px-TVRILogo2019.svg.png"/></channel>
 <channel id="WION.in@SD"><display-name>Wion TV</display-name><icon src="https://dtil.tmsimg.com/assets/s144087_ld_h15_aa.png?lock=720x540"/></channel>
-<programme start="20261230170000 +0000" stop="20261230183000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
-<programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="ANTV.id@SD"><title lang="id">Garis Tangan</title></programme>
-<programme start="20261230193000 +0000" stop="20261230203000 +0000" channel="ANTV.id@SD"><title lang="id">Karma</title></programme>
-<programme start="20261230203000 +0000" stop="20261230213000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
-<programme start="20261230213000 +0000" stop="20261230230000 +0000" channel="ANTV.id@SD"><title lang="id">Hati Ke Hati Bersama Mamah Dedeh</title></programme>
-<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
-<programme start="20261231000000 +0000" stop="20261231013000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
-<programme start="20261231013000 +0000" stop="20261231043000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood Pagi</title></programme>
-<programme start="20261231043000 +0000" stop="20261231073000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood: Spesial Tahun Baru</title></programme>
-<programme start="20261231073000 +0000" stop="20261231090000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood Spesial Tahun Baru</title></programme>
-<programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Tahun Baru</title></programme>
-<programme start="20261231110000 +0000" stop="20261231131500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Tahun Baru</title></programme>
-<programme start="20261231131500 +0000" stop="20261231143000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Tahun Baru</title></programme>
-<programme start="20261231143000 +0000" stop="20261231170000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood: Spesial Tahun Baru</title></programme>
 <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Tahun Baru</title></programme>
 <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
 <programme start="20261231210000 +0000" stop="20261231223000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
@@ -115,7 +100,19 @@
 <programme start="20270102110000 +0000" stop="20270102131500 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Tahun Baru</title></programme>
 <programme start="20270102131500 +0000" stop="20270102150000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Tahun Baru</title></programme>
 <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood: Spesial Tahun Baru</title></programme>
-<programme start="20261231153000 +0000" stop="20261231170000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Putri Love Story</title></programme>
+<programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="ANTV.id@SD"><title lang="id">Bioskop Asia</title></programme>
+<programme start="20270102190000 +0000" stop="20270102191500 +0000" channel="ANTV.id@SD"><title lang="id">Total Football: Highlight</title></programme>
+<programme start="20270102191500 +0000" stop="20270102213000 +0000" channel="ANTV.id@SD"><title lang="id">Serie A Liga Italia</title></programme>
+<programme start="20270102213000 +0000" stop="20270102221500 +0000" channel="ANTV.id@SD"><title lang="id">Total Football: Insight</title></programme>
+<programme start="20270102221500 +0000" stop="20270102230000 +0000" channel="ANTV.id@SD"><title lang="id">Bikin Mewek</title></programme>
+<programme start="20270102230000 +0000" stop="20270103003000 +0000" channel="ANTV.id@SD"><title lang="id">Radha Mohan</title></programme>
+<programme start="20270103003000 +0000" stop="20270103033000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood</title></programme>
+<programme start="20270103033000 +0000" stop="20270103070000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Bollywood: Spesial Tahun Baru</title></programme>
+<programme start="20270103070000 +0000" stop="20270103090000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood Spesial Tahun Baru</title></programme>
+<programme start="20270103090000 +0000" stop="20270103110000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial Tahun Baru</title></programme>
+<programme start="20270103110000 +0000" stop="20270103133000 +0000" channel="ANTV.id@SD"><title lang="id">Serie A Liga Italia</title></programme>
+<programme start="20270103133000 +0000" stop="20270103153000 +0000" channel="ANTV.id@SD"><title lang="id">Sinema Spesial</title></programme>
+<programme start="20270103153000 +0000" stop="20270103173000 +0000" channel="ANTV.id@SD"><title lang="id">Mega Hollywood Spesial Tahun Baru</title></programme>
 <programme start="20261231170000 +0000" stop="20261231183000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Jeritan Kamar Terlarang</title></programme>
 <programme start="20261231183000 +0000" stop="20261231200000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Toko Kr. Amat Sepeda Onthel Badai</title></programme>
 <programme start="20261231200000 +0000" stop="20261231213000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Pembalap Insyaf</title></programme>
@@ -148,7 +145,22 @@
 <programme start="20270102123000 +0000" stop="20270102140000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Tukang Ayam Jadi Dokter</title></programme>
 <programme start="20270102140000 +0000" stop="20270102153000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Petaka Penyihir Cinta</title></programme>
 <programme start="20270102153000 +0000" stop="20270102170000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Telur Asin Cap Cinta</title></programme>
-<programme start="20261231150000 +0000" stop="20261231171500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Grandmaster, The</title></programme>
+<programme start="20270102170000 +0000" stop="20270102183000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Terperangkap Di Alas Roban</title></programme>
+<programme start="20270102183000 +0000" stop="20270102200000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Ketukan Yang Mengancam</title></programme>
+<programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Kembalikan Tubuhku</title></programme>
+<programme start="20270102213000 +0000" stop="20270102230000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Pembalap Insyaf</title></programme>
+<programme start="20270102230000 +0000" stop="20270103003000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Pejantan Tanggung 02</title></programme>
+<programme start="20270103003000 +0000" stop="20270103020000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Tukang Ayam Jadi Dokter</title></programme>
+<programme start="20270103020000 +0000" stop="20270103033000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Telur Asin Cap Cinta</title></programme>
+<programme start="20270103033000 +0000" stop="20270103050000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Cintaku Tak Seindah FTV</title></programme>
+<programme start="20270103050000 +0000" stop="20270103063000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Misteri Di Rusun 313</title></programme>
+<programme start="20270103063000 +0000" stop="20270103080000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Diborgol Cinta</title></programme>
+<programme start="20270103080000 +0000" stop="20270103093000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Putri Salju Van Betawi</title></programme>
+<programme start="20270103093000 +0000" stop="20270103110000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Prajurit Bantegan</title></programme>
+<programme start="20270103110000 +0000" stop="20270103123000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Cintaku Di Kejar Cicilan</title></programme>
+<programme start="20270103123000 +0000" stop="20270103140000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">PDKT Berbahaya</title></programme>
+<programme start="20270103140000 +0000" stop="20270103153000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Cerita Tahun Baru</title></programme>
+<programme start="20270103153000 +0000" stop="20270103170000 +0000" channel="BioskopIndonesia.id@SD"><title lang="id">Cinta Ditolak Disko Bertindak</title></programme>
 <programme start="20261231171500 +0000" stop="20261231190000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Bewitched</title></programme>
 <programme start="20261231190000 +0000" stop="20261231204000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Fight Back to School II</title></programme>
 <programme start="20261231204000 +0000" stop="20261231223000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">IP Man 2</title></programme>
@@ -178,26 +190,20 @@
 <programme start="20270102130000 +0000" stop="20270102144500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Challenge of the Gamesters</title></programme>
 <programme start="20270102144500 +0000" stop="20270102161500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">The Bare-footed Kid</title></programme>
 <programme start="20270102161500 +0000" stop="20270102175000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Open the Coffin</title></programme>
-<programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
-<programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
-<programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Crypto World</title></programme>
-<programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Crypto World</title></programme>
-<programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261230210000 +0000" stop="20261230230000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Closing Bell</title></programme>
-<programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Evening Up</title></programme>
-<programme start="20261231003000 +0000" stop="20261231010000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261231010000 +0000" stop="20261231030000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box - Live</title></programme>
-<programme start="20261231030000 +0000" stop="20261231045500 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Profit - Live</title></programme>
-<programme start="20261231045500 +0000" stop="20261231070000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Power Lunch - Live</title></programme>
-<programme start="20261231070000 +0000" stop="20261231073000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
-<programme start="20261231073000 +0000" stop="20261231080000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
-<programme start="20261231080000 +0000" stop="20261231100000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Closing Bell - Live</title></programme>
-<programme start="20261231100000 +0000" stop="20261231113000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Evening Up - Live</title></programme>
-<programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261231120000 +0000" stop="20261231140000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Squawk Box</title></programme>
-<programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Profit</title></programme>
-<programme start="20261231160000 +0000" stop="20261231165959 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Power Lunch</title></programme>
+<programme start="20270102175000 +0000" stop="20270102192500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">How to Choose a Royal Bride</title></programme>
+<programme start="20270102192500 +0000" stop="20270102210000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Iron Kung Fu Fist</title></programme>
+<programme start="20270102210000 +0000" stop="20270102224000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Get in the Dark</title></programme>
+<programme start="20270102224000 +0000" stop="20270103003000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">That Demon Within</title></programme>
+<programme start="20270103003000 +0000" stop="20270103021000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Doubles Cause Troubles</title></programme>
+<programme start="20270103021000 +0000" stop="20270103033500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">VR Fighter</title></programme>
+<programme start="20270103033500 +0000" stop="20270103054500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Shaolin</title></programme>
+<programme start="20270103054500 +0000" stop="20270103074500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">The Last Tycoon</title></programme>
+<programme start="20270103074500 +0000" stop="20270103092500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">The Magnificent Scoundrels</title></programme>
+<programme start="20270103092500 +0000" stop="20270103113500 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Casino Tycoon</title></programme>
+<programme start="20270103113500 +0000" stop="20270103130000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Out of the Dark</title></programme>
+<programme start="20270103130000 +0000" stop="20270103150000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Flying Swords of Dragon Gate</title></programme>
+<programme start="20270103150000 +0000" stop="20270103164000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">The Illegal Immigrant</title></programme>
+<programme start="20270103164000 +0000" stop="20270103182000 +0000" channel="CelestialMoviesIndonesia.id@SD"><title lang="id">Prince Charming</title></programme>
 <programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
 <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
 <programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
@@ -269,37 +275,50 @@
 <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
 <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
-<programme start="20261230171500 +0000" stop="20261230174500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Malam</title></programme>
-<programme start="20261230174500 +0000" stop="20261230190000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Hour</title></programme>
-<programme start="20261230190000 +0000" stop="20261230201500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Newsroom</title></programme>
-<programme start="20261230201500 +0000" stop="20261230204500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Malam</title></programme>
-<programme start="20261230204500 +0000" stop="20261230211500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Update</title></programme>
-<programme start="20261230211500 +0000" stop="20261230214500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Akhir Pekan</title></programme>
-<programme start="20261230214500 +0000" stop="20261230223000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Gapai Kemuliaan</title></programme>
-<programme start="20261230223000 +0000" stop="20261230233000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Pagi</title></programme>
-<programme start="20261230233000 +0000" stop="20261231003000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia New Day</title></programme>
-<programme start="20261231003000 +0000" stop="20261231013000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Good Morning</title></programme>
-<programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Pagi</title></programme>
-<programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Lacak Kriminal</title></programme>
-<programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Today</title></programme>
-<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Business</title></programme>
-<programme start="20261231040000 +0000" stop="20261231053000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Hour</title></programme>
-<programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">World Now</title></programme>
-<programme start="20261231060000 +0000" stop="20261231064500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia New Day</title></programme>
-<programme start="20261231064500 +0000" stop="20261231071500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Today</title></programme>
-<programme start="20261231071500 +0000" stop="20261231074500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi</title></programme>
-<programme start="20261231074500 +0000" stop="20261231083000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Lacak Kriminal</title></programme>
-<programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">World Now</title></programme>
-<programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Update</title></programme>
-<programme start="20261231093000 +0000" stop="20261231111500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Newsroom</title></programme>
-<programme start="20261231111500 +0000" stop="20261231114500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi</title></programme>
-<programme start="20261231114500 +0000" stop="20261231120000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Update</title></programme>
-<programme start="20261231120000 +0000" stop="20261231133000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Prime News</title></programme>
-<programme start="20261231133000 +0000" stop="20261231143000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">The Economic Focus With Rully</title></programme>
-<programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Malam</title></programme>
-<programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi</title></programme>
-<programme start="20261231153000 +0000" stop="20261231160000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Update</title></programme>
-<programme start="20261231160000 +0000" stop="20261231165959 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Prime News</title></programme>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
+<programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">CNBC Indonesia Awards 2026</title></programme>
+<programme start="20270102213000 +0000" stop="20270102230000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Insurance Forum 2026</title></programme>
+<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
+<programme start="20270102233000 +0000" stop="20270103000000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
+<programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Energy Corner</title></programme>
+<programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Money Talks</title></programme>
+<programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Money Talks</title></programme>
+<programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
+<programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
+<programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Foodagri Insight</title></programme>
+<programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Crypto World</title></programme>
+<programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Crypto World</title></programme>
+<programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Tech A Look</title></programme>
+<programme start="20270103090000 +0000" stop="20270103093000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
+<programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Year 2026</title></programme>
+<programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Big Stories Of The Week</title></programme>
+<programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20270103150000 +0000" stop="20270103153000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20270103153000 +0000" stop="20270103160000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Number&apos;s Bite</title></programme>
+<programme start="20270103160000 +0000" stop="20270103163000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
+<programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="CNBCIndonesia.id@SD"><title lang="id">Cuap Cuap Cuan</title></programme>
 <programme start="20261231171500 +0000" stop="20261231174500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Malam</title></programme>
 <programme start="20261231174500 +0000" stop="20261231190000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Hour</title></programme>
 <programme start="20261231190000 +0000" stop="20261231201500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Newsroom</title></programme>
@@ -360,7 +379,32 @@
 <programme start="20270102143000 +0000" stop="20270102150000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Drive</title></programme>
 <programme start="20270102150000 +0000" stop="20270102154500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Akhir Pekan</title></programme>
 <programme start="20270102154500 +0000" stop="20270102171500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Prime News</title></programme>
-<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Music Lullaby</title></programme>
+<programme start="20270102171500 +0000" stop="20270102174500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Malam</title></programme>
+<programme start="20270102174500 +0000" stop="20270102194500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Newsroom</title></programme>
+<programme start="20270102194500 +0000" stop="20270102211500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Prime News</title></programme>
+<programme start="20270102211500 +0000" stop="20270102214500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi</title></programme>
+<programme start="20270102214500 +0000" stop="20270102223000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Gapai Kemuliaan</title></programme>
+<programme start="20270102223000 +0000" stop="20270102233000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Pagi Akhir Pekan</title></programme>
+<programme start="20270102233000 +0000" stop="20270103003000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia New Day</title></programme>
+<programme start="20270103003000 +0000" stop="20270103013000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Good Morning</title></programme>
+<programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Pagi Akhir Pekan</title></programme>
+<programme start="20270103020000 +0000" stop="20270103023000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Heroes</title></programme>
+<programme start="20270103023000 +0000" stop="20270103030000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Today</title></programme>
+<programme start="20270103030000 +0000" stop="20270103040000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Talk Is Fun</title></programme>
+<programme start="20270103040000 +0000" stop="20270103053000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia News Hour</title></programme>
+<programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Sports</title></programme>
+<programme start="20270103060000 +0000" stop="20270103070000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia New Day</title></programme>
+<programme start="20270103070000 +0000" stop="20270103071500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Today</title></programme>
+<programme start="20270103071500 +0000" stop="20270103081500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Akhir Pekan</title></programme>
+<programme start="20270103081500 +0000" stop="20270103090000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Lacak Kriminal</title></programme>
+<programme start="20270103090000 +0000" stop="20270103111500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Newsroom</title></programme>
+<programme start="20270103111500 +0000" stop="20270103120000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Akhir Pekan</title></programme>
+<programme start="20270103120000 +0000" stop="20270103133000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Prime News</title></programme>
+<programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Malam</title></programme>
+<programme start="20270103140000 +0000" stop="20270103143000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Lacak Kriminal</title></programme>
+<programme start="20270103143000 +0000" stop="20270103150000 +0000" channel="CNNIndonesia.id@SD"><title lang="id">CNN Indonesia Tech</title></programme>
+<programme start="20270103150000 +0000" stop="20270103154500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Redaksi Akhir Pekan</title></programme>
+<programme start="20270103154500 +0000" stop="20270103171500 +0000" channel="CNNIndonesia.id@SD"><title lang="id">Prime News</title></programme>
 <programme start="20261231170000 +0000" stop="20261231220000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Music Lullaby</title></programme>
 <programme start="20261231220000 +0000" stop="20261231223000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Iqro</title></programme>
 <programme start="20261231223000 +0000" stop="20261231230000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Dunia Binatang</title></programme>
@@ -432,41 +476,41 @@
 <programme start="20270102140000 +0000" stop="20270102144500 +0000" channel="DuniaAnak.id@SD"><title lang="id">Superkids</title></programme>
 <programme start="20270102144500 +0000" stop="20270102150000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Dunia Air</title></programme>
 <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Music Lullaby</title></programme>
-<programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="DuniaLain.id@SD"><title lang="id">Dua Dunia</title></programme>
-<programme start="20261230173000 +0000" stop="20261230181500 +0000" channel="DuniaLain.id@SD"><title lang="id">Yang Tak Terungkap</title></programme>
-<programme start="20261230181500 +0000" stop="20261230184500 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Dunia</title></programme>
-<programme start="20261230184500 +0000" stop="20261230194500 +0000" channel="DuniaLain.id@SD"><title lang="id">Kumis</title></programme>
-<programme start="20261230194500 +0000" stop="20261230204500 +0000" channel="DuniaLain.id@SD"><title lang="id">Zona Angker S3</title></programme>
-<programme start="20261230204500 +0000" stop="20261230213000 +0000" channel="DuniaLain.id@SD"><title lang="id">Secret Story</title></programme>
-<programme start="20261230213000 +0000" stop="20261230221500 +0000" channel="DuniaLain.id@SD"><title lang="id">Kisah Nyata</title></programme>
-<programme start="20261230221500 +0000" stop="20261230230000 +0000" channel="DuniaLain.id@SD"><title lang="id">Centhini</title></programme>
-<programme start="20261230230000 +0000" stop="20261230233000 +0000" channel="DuniaLain.id@SD"><title lang="id">Pajri</title></programme>
-<programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="DuniaLain.id@SD"><title lang="id">El Adventure Camping Horor</title></programme>
-<programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Tempat Angker</title></programme>
-<programme start="20261231003000 +0000" stop="20261231010000 +0000" channel="DuniaLain.id@SD"><title lang="id">Project Malam</title></programme>
-<programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="DuniaLain.id@SD"><title lang="id">Dua Dunia</title></programme>
-<programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="DuniaLain.id@SD"><title lang="id">Kumis</title></programme>
-<programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="DuniaLain.id@SD"><title lang="id">Zona Angker S3</title></programme>
-<programme start="20261231033000 +0000" stop="20261231041500 +0000" channel="DuniaLain.id@SD"><title lang="id">Kisah Nyata</title></programme>
-<programme start="20261231041500 +0000" stop="20261231044500 +0000" channel="DuniaLain.id@SD"><title lang="id">El Adventure Camping Horor</title></programme>
-<programme start="20261231044500 +0000" stop="20261231053000 +0000" channel="DuniaLain.id@SD"><title lang="id">Gerbang Dunia Lain</title></programme>
-<programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="DuniaLain.id@SD"><title lang="id">Pajri</title></programme>
-<programme start="20261231060000 +0000" stop="20261231063000 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Tempat Angker</title></programme>
-<programme start="20261231063000 +0000" stop="20261231071500 +0000" channel="DuniaLain.id@SD"><title lang="id">Secret Story</title></programme>
-<programme start="20261231071500 +0000" stop="20261231074500 +0000" channel="DuniaLain.id@SD"><title lang="id">Project Malam</title></programme>
-<programme start="20261231074500 +0000" stop="20261231081500 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Dunia</title></programme>
-<programme start="20261231081500 +0000" stop="20261231091500 +0000" channel="DuniaLain.id@SD"><title lang="id">Kumis</title></programme>
-<programme start="20261231091500 +0000" stop="20261231101500 +0000" channel="DuniaLain.id@SD"><title lang="id">Zona Angker S3</title></programme>
-<programme start="20261231101500 +0000" stop="20261231110000 +0000" channel="DuniaLain.id@SD"><title lang="id">Ghost Hunter</title></programme>
-<programme start="20261231110000 +0000" stop="20261231114500 +0000" channel="DuniaLain.id@SD"><title lang="id">Centhini</title></programme>
-<programme start="20261231114500 +0000" stop="20261231121500 +0000" channel="DuniaLain.id@SD"><title lang="id">Pajri</title></programme>
-<programme start="20261231121500 +0000" stop="20261231124500 +0000" channel="DuniaLain.id@SD"><title lang="id">Project Malam</title></programme>
-<programme start="20261231124500 +0000" stop="20261231133000 +0000" channel="DuniaLain.id@SD"><title lang="id">Secret Story</title></programme>
-<programme start="20261231133000 +0000" stop="20261231140000 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Tempat Angker</title></programme>
-<programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="DuniaLain.id@SD"><title lang="id">El Adventure Camping Horor</title></programme>
-<programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Dunia</title></programme>
-<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="DuniaLain.id@SD"><title lang="id">Zona Angker S3</title></programme>
-<programme start="20261231160000 +0000" stop="20261231165959 +0000" channel="DuniaLain.id@SD"><title lang="id">Kumis</title></programme>
+<programme start="20270102170000 +0000" stop="20270102220000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Music Lullaby</title></programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Kegiatan Anak Indonesia</title></programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Amazing Kids</title></programme>
+<programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="DuniaAnak.id@SD"><title lang="id">My Trip My Advanture Kids</title></programme>
+<programme start="20270103000000 +0000" stop="20270103003000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Dunia Binatang</title></programme>
+<programme start="20270103003000 +0000" stop="20270103010000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Bocah Petualang</title></programme>
+<programme start="20270103010000 +0000" stop="20270103013000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Plentis Kentus</title></programme>
+<programme start="20270103013000 +0000" stop="20270103020000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Petualangan Sains</title></programme>
+<programme start="20270103020000 +0000" stop="20270103024500 +0000" channel="DuniaAnak.id@SD"><title lang="id">Superkids</title></programme>
+<programme start="20270103024500 +0000" stop="20270103030000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Dunia Air</title></programme>
+<programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Kegiatan Anak Indonesia</title></programme>
+<programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Si Otan</title></programme>
+<programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Bocah Ngapa(K) Ya</title></programme>
+<programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Belajar Bahasa Inggris</title></programme>
+<programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Kuala S2</title></programme>
+<programme start="20270103053000 +0000" stop="20270103060000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Bocah Petualang</title></programme>
+<programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Dunia Binatang</title></programme>
+<programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Belajar Bahasa Mandarin</title></programme>
+<programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Si Otan</title></programme>
+<programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Kegiatan Anak Indonesia</title></programme>
+<programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Plentis Kentus</title></programme>
+<programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Bocah Ngapa(K) Ya</title></programme>
+<programme start="20270103090000 +0000" stop="20270103094500 +0000" channel="DuniaAnak.id@SD"><title lang="id">Superkids</title></programme>
+<programme start="20270103094500 +0000" stop="20270103100000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Dunia Air</title></programme>
+<programme start="20270103100000 +0000" stop="20270103103000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Dunia Binatang</title></programme>
+<programme start="20270103103000 +0000" stop="20270103110000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Belajar Bahasa Mandarin</title></programme>
+<programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Si Otan</title></programme>
+<programme start="20270103113000 +0000" stop="20270103120000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Bocah Petualang</title></programme>
+<programme start="20270103120000 +0000" stop="20270103123000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Bocah Ngapa(K) Ya</title></programme>
+<programme start="20270103123000 +0000" stop="20270103130000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Belajar Bahasa Inggris</title></programme>
+<programme start="20270103130000 +0000" stop="20270103133000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Kuala S2</title></programme>
+<programme start="20270103133000 +0000" stop="20270103140000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Amazing Kids</title></programme>
+<programme start="20270103140000 +0000" stop="20270103144500 +0000" channel="DuniaAnak.id@SD"><title lang="id">My Trip My Advanture Kids</title></programme>
+<programme start="20270103144500 +0000" stop="20270103150000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Dunia Air</title></programme>
+<programme start="20270103150000 +0000" stop="20270103170000 +0000" channel="DuniaAnak.id@SD"><title lang="id">Music Lullaby</title></programme>
 <programme start="20261231170000 +0000" stop="20261231173000 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Dunia</title></programme>
 <programme start="20261231173000 +0000" stop="20261231181500 +0000" channel="DuniaLain.id@SD"><title lang="id">Secret Story</title></programme>
 <programme start="20261231181500 +0000" stop="20261231184500 +0000" channel="DuniaLain.id@SD"><title lang="id">Dua Dunia</title></programme>
@@ -544,20 +588,47 @@
 <programme start="20270102150000 +0000" stop="20270102154500 +0000" channel="DuniaLain.id@SD"><title lang="id">Centhini</title></programme>
 <programme start="20270102154500 +0000" stop="20270102163000 +0000" channel="DuniaLain.id@SD"><title lang="id">Secret Story</title></programme>
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Dunia</title></programme>
-<programme start="20261230170000 +0000" stop="20261230191500 +0000" channel="Indosiar.id@SD"><title lang="id">Blockbuster Special Liburan: Rumble In The Bronx</title></programme>
-<programme start="20261230191500 +0000" stop="20261230203000 +0000" channel="Indosiar.id@SD"><title lang="id">Mega Film Asia: Ten Brothers</title></programme>
-<programme start="20261230203000 +0000" stop="20261230213000 +0000" channel="Indosiar.id@SD"><title lang="id">Mega Series Action Asia : Pendekar Hina Kelana</title></programme>
-<programme start="20261230213000 +0000" stop="20261230223000 +0000" channel="Indosiar.id@SD"><title lang="id">Fokus Pagi</title></programme>
-<programme start="20261230223000 +0000" stop="20261231013000 +0000" channel="Indosiar.id@SD"><title lang="id">Merangkai Kisah Indah</title></programme>
-<programme start="20261231013000 +0000" stop="20261231030000 +0000" channel="Indosiar.id@SD"><title lang="id">Kisah Nyata Pagi</title></programme>
-<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="Indosiar.id@SD"><title lang="id">Hot Kiss</title></programme>
-<programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="Indosiar.id@SD"><title lang="id">Patroli Siang</title></programme>
-<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="Indosiar.id@SD"><title lang="id">Fokus Siang</title></programme>
-<programme start="20261231050000 +0000" stop="20261231063000 +0000" channel="Indosiar.id@SD"><title lang="id">Kisah Nyata Siang</title></programme>
-<programme start="20261231063000 +0000" stop="20261231080000 +0000" channel="Indosiar.id@SD"><title lang="id">Kisah Nyata</title></programme>
-<programme start="20261231080000 +0000" stop="20261231100000 +0000" channel="Indosiar.id@SD"><title lang="id">Kisah Nyata Sore Spesial</title></programme>
-<programme start="20261231100000 +0000" stop="20261231120000 +0000" channel="Indosiar.id@SD"><title lang="id">Merangkai Kisah Indah</title></programme>
-<programme start="20261231120000 +0000" stop="20261231165959 +0000" channel="Indosiar.id@SD"><title lang="id">Happy New Year 2027 Indonesia</title></programme>
+<programme start="20270102170000 +0000" stop="20270102174500 +0000" channel="DuniaLain.id@SD"><title lang="id">Ghost Hunter</title></programme>
+<programme start="20270102174500 +0000" stop="20270102180000 +0000" channel="DuniaLain.id@SD"><title lang="id">Kabar Mistis S2</title></programme>
+<programme start="20270102180000 +0000" stop="20270102184500 +0000" channel="DuniaLain.id@SD"><title lang="id">Gost</title></programme>
+<programme start="20270102184500 +0000" stop="20270102193000 +0000" channel="DuniaLain.id@SD"><title lang="id">Kisah Nyata</title></programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="DuniaLain.id@SD"><title lang="id">Dua Dunia</title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Tempat Angker</title></programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="DuniaLain.id@SD"><title lang="id">Project Malam</title></programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="DuniaLain.id@SD"><title lang="id">Seram</title></programme>
+<programme start="20270102213000 +0000" stop="20270102221500 +0000" channel="DuniaLain.id@SD"><title lang="id">Jangan Nonton Sendirian</title></programme>
+<programme start="20270102221500 +0000" stop="20270102230000 +0000" channel="DuniaLain.id@SD"><title lang="id">Yang Tak Terungkap</title></programme>
+<programme start="20270102230000 +0000" stop="20270102231500 +0000" channel="DuniaLain.id@SD"><title lang="id">Kabar Mistis S2</title></programme>
+<programme start="20270102231500 +0000" stop="20270103000000 +0000" channel="DuniaLain.id@SD"><title lang="id">Centhini</title></programme>
+<programme start="20270103000000 +0000" stop="20270103004500 +0000" channel="DuniaLain.id@SD"><title lang="id">Secret Story</title></programme>
+<programme start="20270103004500 +0000" stop="20270103011500 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Dunia</title></programme>
+<programme start="20270103011500 +0000" stop="20270103014500 +0000" channel="DuniaLain.id@SD"><title lang="id">Pajri</title></programme>
+<programme start="20270103014500 +0000" stop="20270103021500 +0000" channel="DuniaLain.id@SD"><title lang="id">El Adventure Camping Horor</title></programme>
+<programme start="20270103021500 +0000" stop="20270103024500 +0000" channel="DuniaLain.id@SD"><title lang="id">Ssstt Jangan Sendirian</title></programme>
+<programme start="20270103024500 +0000" stop="20270103033000 +0000" channel="DuniaLain.id@SD"><title lang="id">Gerbang Dunia Lain</title></programme>
+<programme start="20270103033000 +0000" stop="20270103041500 +0000" channel="DuniaLain.id@SD"><title lang="id">Ghost Hunter</title></programme>
+<programme start="20270103041500 +0000" stop="20270103043000 +0000" channel="DuniaLain.id@SD"><title lang="id">Kabar Mistis S2</title></programme>
+<programme start="20270103043000 +0000" stop="20270103051500 +0000" channel="DuniaLain.id@SD"><title lang="id">Gost</title></programme>
+<programme start="20270103051500 +0000" stop="20270103060000 +0000" channel="DuniaLain.id@SD"><title lang="id">Kisah Nyata</title></programme>
+<programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="DuniaLain.id@SD"><title lang="id">Dua Dunia</title></programme>
+<programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="DuniaLain.id@SD"><title lang="id">Project Malam</title></programme>
+<programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Tempat Angker</title></programme>
+<programme start="20270103073000 +0000" stop="20270103080000 +0000" channel="DuniaLain.id@SD"><title lang="id">Seram</title></programme>
+<programme start="20270103080000 +0000" stop="20270103084500 +0000" channel="DuniaLain.id@SD"><title lang="id">Jangan Nonton Sendirian</title></programme>
+<programme start="20270103084500 +0000" stop="20270103093000 +0000" channel="DuniaLain.id@SD"><title lang="id">Yang Tak Terungkap</title></programme>
+<programme start="20270103093000 +0000" stop="20270103094500 +0000" channel="DuniaLain.id@SD"><title lang="id">Kabar Mistis S2</title></programme>
+<programme start="20270103094500 +0000" stop="20270103103000 +0000" channel="DuniaLain.id@SD"><title lang="id">Centhini</title></programme>
+<programme start="20270103103000 +0000" stop="20270103111500 +0000" channel="DuniaLain.id@SD"><title lang="id">Secret Story</title></programme>
+<programme start="20270103111500 +0000" stop="20270103114500 +0000" channel="DuniaLain.id@SD"><title lang="id">Misteri Dunia</title></programme>
+<programme start="20270103114500 +0000" stop="20270103121500 +0000" channel="DuniaLain.id@SD"><title lang="id">Project Malam</title></programme>
+<programme start="20270103121500 +0000" stop="20270103124500 +0000" channel="DuniaLain.id@SD"><title lang="id">Pajri</title></programme>
+<programme start="20270103124500 +0000" stop="20270103131500 +0000" channel="DuniaLain.id@SD"><title lang="id">Seram</title></programme>
+<programme start="20270103131500 +0000" stop="20270103140000 +0000" channel="DuniaLain.id@SD"><title lang="id">Gerbang Dunia Lain</title></programme>
+<programme start="20270103140000 +0000" stop="20270103144500 +0000" channel="DuniaLain.id@SD"><title lang="id">Ghost Hunter</title></programme>
+<programme start="20270103144500 +0000" stop="20270103150000 +0000" channel="DuniaLain.id@SD"><title lang="id">Kabar Mistis S2</title></programme>
+<programme start="20270103150000 +0000" stop="20270103154500 +0000" channel="DuniaLain.id@SD"><title lang="id">Gost</title></programme>
+<programme start="20270103154500 +0000" stop="20270103163000 +0000" channel="DuniaLain.id@SD"><title lang="id">Kisah Nyata</title></programme>
+<programme start="20270103163000 +0000" stop="20270103170000 +0000" channel="DuniaLain.id@SD"><title lang="id">Dua Dunia</title></programme>
 <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="Indosiar.id@SD"><title lang="id">Blockbuster Special Liburan: Kungfu Yoga</title></programme>
 <programme start="20261231200000 +0000" stop="20261231213000 +0000" channel="Indosiar.id@SD"><title lang="id">Mega Series Action Asia : Pendekar Hina Kelana</title></programme>
 <programme start="20261231213000 +0000" stop="20261231230000 +0000" channel="Indosiar.id@SD"><title lang="id">Fokus Pagi</title></programme>
@@ -587,29 +658,20 @@
 <programme start="20270102113000 +0000" stop="20270102140000 +0000" channel="Indosiar.id@SD"><title lang="id">BRI Super League 2026/27</title></programme>
 <programme start="20270102140000 +0000" stop="20270102160000 +0000" channel="Indosiar.id@SD"><title lang="id">BRI Super League 2026/27</title></programme>
 <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="Indosiar.id@SD"><title lang="id">Mega Film Asia: The Roundup</title></programme>
-<programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="JakTV.id@SD"><title lang="id">CHESS PLAYER</title></programme>
-<programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="JakTV.id@SD"><title lang="id">CONA BLUE</title></programme>
-<programme start="20261231030000 +0000" stop="20261231033000 +0000" channel="JakTV.id@SD"><title lang="id">EVERYDAY CHINESE</title></programme>
-<programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="JakTV.id@SD"><title lang="id">ANIMAL ACTION</title></programme>
-<programme start="20261231040000 +0000" stop="20261231043000 +0000" channel="JakTV.id@SD"><title lang="id">CAVE AND CAVERN</title></programme>
-<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="JakTV.id@SD"><title lang="id">NINJAO</title></programme>
-<programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="JakTV.id@SD"><title lang="id">INOVATOR</title></programme>
-<programme start="20261231053000 +0000" stop="20261231060000 +0000" channel="JakTV.id@SD"><title lang="id">REZEKI API</title></programme>
-<programme start="20261231060000 +0000" stop="20261231063000 +0000" channel="JakTV.id@SD"><title lang="id">KIDDIES WORLD</title></programme>
-<programme start="20261231063000 +0000" stop="20261231070000 +0000" channel="JakTV.id@SD"><title lang="id">KARA DAN MAYI</title></programme>
-<programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="JakTV.id@SD"><title lang="id">MEDIKA NATURA</title></programme>
-<programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="JakTV.id@SD"><title lang="id">LIKE A FLOWING RIVER</title></programme>
-<programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="JakTV.id@SD"><title lang="id">COOKING TIME</title></programme>
-<programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="JakTV.id@SD"><title lang="id">MY HEALTH MY CHOICE</title></programme>
-<programme start="20261231100000 +0000" stop="20261231110000 +0000" channel="JakTV.id@SD"><title lang="id">JENDELA TIONGKOK</title></programme>
-<programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="JakTV.id@SD"><title lang="id">MUSLIMPEDIA</title></programme>
-<programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="JakTV.id@SD"><title lang="id">THE CLOTH STORY</title></programme>
-<programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="JakTV.id@SD"><title lang="id">NINJAO</title></programme>
-<programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="JakTV.id@SD"><title lang="id">DUNIA KITA</title></programme>
-<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="JakTV.id@SD"><title lang="id">BE TOGETHER</title></programme>
-<programme start="20261231140000 +0000" stop="20261231150000 +0000" channel="JakTV.id@SD"><title lang="id">MEDIKA NATURA</title></programme>
-<programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="JakTV.id@SD"><title lang="id">SKAKMAT</title></programme>
-<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Mixtape</title></programme>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Indosiar.id@SD"><title lang="id">Mega Film Asia: Viral Factor</title></programme>
+<programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="Indosiar.id@SD"><title lang="id">Mega Film Asia: Rich And Famous</title></programme>
+<programme start="20270102213000 +0000" stop="20270102230000 +0000" channel="Indosiar.id@SD"><title lang="id">Fokus Pagi</title></programme>
+<programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="Indosiar.id@SD"><title lang="id">Merangkai Kisah Indah</title></programme>
+<programme start="20270103000000 +0000" stop="20270103020000 +0000" channel="Indosiar.id@SD"><title lang="id">Kisah Nyata Pagi</title></programme>
+<programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="Indosiar.id@SD"><title lang="id">Best Kiss</title></programme>
+<programme start="20270103030000 +0000" stop="20270103033000 +0000" channel="Indosiar.id@SD"><title lang="id">Patroli Siang</title></programme>
+<programme start="20270103033000 +0000" stop="20270103040000 +0000" channel="Indosiar.id@SD"><title lang="id">Fokus Siang</title></programme>
+<programme start="20270103040000 +0000" stop="20270103060000 +0000" channel="Indosiar.id@SD"><title lang="id">Kisah Nyata Siang</title></programme>
+<programme start="20270103060000 +0000" stop="20270103080000 +0000" channel="Indosiar.id@SD"><title lang="id">Kisah Nyata Sore Spesial</title></programme>
+<programme start="20270103080000 +0000" stop="20270103103000 +0000" channel="Indosiar.id@SD"><title lang="id">BRI Super League 2026/27</title></programme>
+<programme start="20270103103000 +0000" stop="20270103113000 +0000" channel="Indosiar.id@SD"><title lang="id">Merangkai Kisah Indah</title></programme>
+<programme start="20270103113000 +0000" stop="20270103140000 +0000" channel="Indosiar.id@SD"><title lang="id">BRI Super League 2026/27</title></programme>
+<programme start="20270103140000 +0000" stop="20270103180000 +0000" channel="Indosiar.id@SD"><title lang="id">D&apos;Academy 8 - Best Of Top 8 Result Malam Kedua</title></programme>
 <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Senandung Pria</title></programme>
 <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Female Picks</title></programme>
 <programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Mixtape</title></programme>
@@ -664,20 +726,34 @@
 <programme start="20270102130000 +0000" stop="20270102140000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Senandung Pria</title></programme>
 <programme start="20270102140000 +0000" stop="20270102150000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Female Picks</title></programme>
 <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Mixtape</title></programme>
-<programme start="20261230170100 +0000" stop="20261230190000 +0000" channel="RCTI.id@SD"><title lang="id">Jangan Bercerai Bunda</title></programme>
-<programme start="20261230190000 +0000" stop="20261230210000 +0000" channel="RCTI.id@SD"><title lang="id">Roman Picisan</title></programme>
-<programme start="20261230210000 +0000" stop="20261230221500 +0000" channel="RCTI.id@SD"><title lang="id">Roman Picisan</title></programme>
-<programme start="20261230221500 +0000" stop="20261230224500 +0000" channel="RCTI.id@SD"><title lang="id">Seputar iNews</title></programme>
-<programme start="20261230224500 +0000" stop="20261231020000 +0000" channel="RCTI.id@SD"><title lang="id">Preman Pensiun Deui</title></programme>
-<programme start="20261231020000 +0000" stop="20261231031500 +0000" channel="RCTI.id@SD"><title lang="id">Terikat Janji Selamanya</title></programme>
-<programme start="20261231031500 +0000" stop="20261231034500 +0000" channel="RCTI.id@SD"><title lang="id">Go Spot Eksklusif</title></programme>
-<programme start="20261231034500 +0000" stop="20261231050000 +0000" channel="RCTI.id@SD"><title lang="id">Terikat Janji Selamanya</title></programme>
-<programme start="20261231050000 +0000" stop="20261231103000 +0000" channel="RCTI.id@SD"><title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title></programme>
-<programme start="20261231103000 +0000" stop="20261231120000 +0000" channel="RCTI.id@SD"><title lang="id">Tertulis Untuk Kita</title></programme>
-<programme start="20261231120000 +0000" stop="20261231133000 +0000" channel="RCTI.id@SD"><title lang="id">Terikat Janji</title></programme>
-<programme start="20261231133000 +0000" stop="20261231150000 +0000" channel="RCTI.id@SD"><title lang="id">Terbaik Itu Kamu</title></programme>
-<programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="RCTI.id@SD"><title lang="id">Terbelenggu Rindu Amira</title></programme>
-<programme start="20261231160000 +0000" stop="20261231165959 +0000" channel="RCTI.id@SD"><title lang="id">Christmas Celebration 2026</title></programme>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Senggol Endol</title></programme>
+<programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Kang Gendang</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Ngudut</title></programme>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Dangdut Wuenak Puol</title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Pokok&apos;e Joged</title></programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">K-Dut</title></programme>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Senandung Pria</title></programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Female Picks</title></programme>
+<programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">New Release</title></programme>
+<programme start="20270103000000 +0000" stop="20270103010000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Best Indonesian Soundtrack</title></programme>
+<programme start="20270103010000 +0000" stop="20270103020000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Indie Lokal</title></programme>
+<programme start="20270103020000 +0000" stop="20270103040000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Mixtape</title></programme>
+<programme start="20270103040000 +0000" stop="20270103043000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Music Update S2</title></programme>
+<programme start="20270103043000 +0000" stop="20270103050000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Music Update S2</title></programme>
+<programme start="20270103050000 +0000" stop="20270103060000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Music For Us</title></programme>
+<programme start="20270103060000 +0000" stop="20270103063000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Senggol Endol</title></programme>
+<programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Ngudut</title></programme>
+<programme start="20270103070000 +0000" stop="20270103080000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Dangdut Wuenak Puol</title></programme>
+<programme start="20270103080000 +0000" stop="20270103083000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Pokok&apos;e Joged</title></programme>
+<programme start="20270103083000 +0000" stop="20270103090000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">K-Dut</title></programme>
+<programme start="20270103090000 +0000" stop="20270103093000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">New Release</title></programme>
+<programme start="20270103093000 +0000" stop="20270103100000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Music Update S2</title></programme>
+<programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Best Indonesian Soundtrack</title></programme>
+<programme start="20270103110000 +0000" stop="20270103120000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Indie Lokal</title></programme>
+<programme start="20270103120000 +0000" stop="20270103130000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Indonesian Top 10</title></programme>
+<programme start="20270103130000 +0000" stop="20270103140000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Senandung Pria</title></programme>
+<programme start="20270103140000 +0000" stop="20270103150000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Female Picks</title></programme>
+<programme start="20270103150000 +0000" stop="20270103170000 +0000" channel="MusikIndonesia.id@SD"><title lang="id">Mixtape</title></programme>
 <programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="RCTI.id@SD"><title lang="id">Jangan Bercerai Bunda</title></programme>
 <programme start="20261231190000 +0000" stop="20261231200000 +0000" channel="RCTI.id@SD"><title lang="id">Roman Picisan</title></programme>
 <programme start="20261231200000 +0000" stop="20261231221500 +0000" channel="RCTI.id@SD"><title lang="id">Misa Natal Vatikan</title></programme>
@@ -704,20 +780,21 @@
 <programme start="20270102133000 +0000" stop="20270102150000 +0000" channel="RCTI.id@SD"><title lang="id">Terbaik Itu Kamu</title></programme>
 <programme start="20270102150000 +0000" stop="20270102160000 +0000" channel="RCTI.id@SD"><title lang="id">Microdrama+</title></programme>
 <programme start="20270102160000 +0000" stop="20270102170100 +0000" channel="RCTI.id@SD"><title lang="id">Layar Drama RCTI</title></programme>
-<programme start="20261230173800 +0000" stop="20261230185400 +0000" channel="SCTV.id@SD"><title lang="id">FTV Utama</title></programme>
-<programme start="20261230185400 +0000" stop="20261230213000 +0000" channel="SCTV.id@SD"><title lang="id">Fulham Vs Arsenal - Premier League</title></programme>
-<programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="SCTV.id@SD"><title lang="id">Buser</title></programme>
-<programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="SCTV.id@SD"><title lang="id">Liputan 6 Pagi</title></programme>
-<programme start="20261230230000 +0000" stop="20261231001500 +0000" channel="SCTV.id@SD"><title lang="id">Halo Selebriti</title></programme>
-<programme start="20261231001500 +0000" stop="20261231011500 +0000" channel="SCTV.id@SD"><title lang="id">Pop Up!</title></programme>
-<programme start="20261231011500 +0000" stop="20261231030000 +0000" channel="SCTV.id@SD"><title lang="id">FTV Pagi Spesial</title></programme>
-<programme start="20261231030000 +0000" stop="20261231050000 +0000" channel="SCTV.id@SD"><title lang="id">FTV Pagi</title></programme>
-<programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="SCTV.id@SD"><title lang="id">Liputan 6 Siang</title></programme>
-<programme start="20261231053000 +0000" stop="20261231100000 +0000" channel="SCTV.id@SD"><title lang="id">Samudra Cinta</title></programme>
-<programme start="20261231100000 +0000" stop="20261231111500 +0000" channel="SCTV.id@SD"><title lang="id">Cinta Seluas Samudra</title></programme>
-<programme start="20261231111500 +0000" stop="20261231130000 +0000" channel="SCTV.id@SD"><title lang="id">Cahaya Bidadari</title></programme>
-<programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="SCTV.id@SD"><title lang="id">Wajah Cinta Yang Lain</title></programme>
-<programme start="20261231140000 +0000" stop="20261231165959 +0000" channel="SCTV.id@SD"><title lang="id">Gempita 2027</title></programme>
+<programme start="20270102170100 +0000" stop="20270102190000 +0000" channel="RCTI.id@SD"><title lang="id">Jangan Bercerai Bunda</title></programme>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="RCTI.id@SD"><title lang="id">Roman Picisan</title></programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="RCTI.id@SD"><title lang="id">Mujizat Itu Nyata</title></programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="RCTI.id@SD"><title lang="id">Roman Picisan</title></programme>
+<programme start="20270102210000 +0000" stop="20270102224500 +0000" channel="RCTI.id@SD"><title lang="id">Roman Picisan</title></programme>
+<programme start="20270102224500 +0000" stop="20270103010000 +0000" channel="RCTI.id@SD"><title lang="id">Semangat Pagi Upin &amp; Ipin</title></programme>
+<programme start="20270103010000 +0000" stop="20270103031500 +0000" channel="RCTI.id@SD"><title lang="id">Entong</title></programme>
+<programme start="20270103031500 +0000" stop="20270103034500 +0000" channel="RCTI.id@SD"><title lang="id">Kiko</title></programme>
+<programme start="20270103034500 +0000" stop="20270103050000 +0000" channel="RCTI.id@SD"><title lang="id">Terikat Janji Selamanya</title></programme>
+<programme start="20270103050000 +0000" stop="20270103103000 +0000" channel="RCTI.id@SD"><title lang="id">Ikatan Cinta Aldebaran &amp; Andin</title></programme>
+<programme start="20270103103000 +0000" stop="20270103120000 +0000" channel="RCTI.id@SD"><title lang="id">Tertulis Untuk Kita</title></programme>
+<programme start="20270103120000 +0000" stop="20270103133000 +0000" channel="RCTI.id@SD"><title lang="id">Terikat Janji</title></programme>
+<programme start="20270103133000 +0000" stop="20270103150000 +0000" channel="RCTI.id@SD"><title lang="id">Terbaik Itu Kamu</title></programme>
+<programme start="20270103150000 +0000" stop="20270103154500 +0000" channel="RCTI.id@SD"><title lang="id">Microdrama+</title></programme>
+<programme start="20270103154500 +0000" stop="20270103170100 +0000" channel="RCTI.id@SD"><title lang="id">RCTI Sport</title></programme>
 <programme start="20261231173000 +0000" stop="20261231200000 +0000" channel="SCTV.id@SD"><title lang="id">Film Layar Lebar Spesial Tahun Baru</title></programme>
 <programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="SCTV.id@SD"><title lang="id">Sinema Dini Hari</title></programme>
 <programme start="20261231210000 +0000" stop="20261231213000 +0000" channel="SCTV.id@SD"><title lang="id">Barakallah</title></programme>
@@ -752,23 +829,25 @@
 <programme start="20270102130000 +0000" stop="20270102143000 +0000" channel="SCTV.id@SD"><title lang="id">Wajah Cinta Yang Lain</title></programme>
 <programme start="20270102143000 +0000" stop="20270102160000 +0000" channel="SCTV.id@SD"><title lang="id">Kesetiaan</title></programme>
 <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="SCTV.id@SD"><title lang="id">Film Layar Lebar Spesial Tahun Baru</title></programme>
-<programme start="20261230174500 +0000" stop="20261230190000 +0000" channel="Trans7.id@SD"><title lang="id">Warkop Spesial Liburan : Setan Kredit</title></programme>
-<programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="Trans7.id@SD"><title lang="id">Best Fishing</title></programme>
-<programme start="20261230193000 +0000" stop="20261230201500 +0000" channel="Trans7.id@SD"><title lang="id">Super Tawa</title></programme>
-<programme start="20261230201500 +0000" stop="20261230210000 +0000" channel="Trans7.id@SD"><title lang="id">LOL Comediha!</title></programme>
-<programme start="20261230210000 +0000" stop="20261230214500 +0000" channel="Trans7.id@SD"><title lang="id">LOL Comediha!</title></programme>
-<programme start="20261230214500 +0000" stop="20261230223000 +0000" channel="Trans7.id@SD"><title lang="id">Big Bang!</title></programme>
-<programme start="20261230223000 +0000" stop="20261230233000 +0000" channel="Trans7.id@SD"><title lang="id">Redaksi Pagi</title></programme>
-<programme start="20261230233000 +0000" stop="20261231003000 +0000" channel="Trans7.id@SD"><title lang="id">Spotlite</title></programme>
-<programme start="20261231003000 +0000" stop="20261231013000 +0000" channel="Trans7.id@SD"><title lang="id">Selebrita Pagi</title></programme>
-<programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="Trans7.id@SD"><title lang="id">FYP - For Your Pagi</title></programme>
-<programme start="20261231023000 +0000" stop="20261231043000 +0000" channel="Trans7.id@SD"><title lang="id">Movievaganza Spesial Tahun Baru : Ancika</title></programme>
-<programme start="20261231043000 +0000" stop="20261231070000 +0000" channel="Trans7.id@SD"><title lang="id">Movievaganza Spesial Tahun Baru : Ipar Adalah Maut</title></programme>
-<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="Trans7.id@SD"><title lang="id">Movievaganza Spesial Tahun Baru : Sekawan Limo</title></programme>
-<programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="Trans7.id@SD"><title lang="id">Movievaganza Spesial Tahun Baru : Gampang Cuan</title></programme>
-<programme start="20261231110000 +0000" stop="20261231133000 +0000" channel="Trans7.id@SD"><title lang="id">Movievaganza Spesial Tahun Baru : Agak Laen</title></programme>
-<programme start="20261231133000 +0000" stop="20261231150000 +0000" channel="Trans7.id@SD"><title lang="id">Arisan Episode Tahun Baru</title></programme>
-<programme start="20261231150000 +0000" stop="20261231165959 +0000" channel="Trans7.id@SD"><title lang="id">Movievaganza Spesial Tahun Baru : Kang Mak</title></programme>
+<programme start="20270102180000 +0000" stop="20270102191500 +0000" channel="SCTV.id@SD"><title lang="id">FTV Utama</title></programme>
+<programme start="20270102191500 +0000" stop="20270102201500 +0000" channel="SCTV.id@SD"><title lang="id">Sinema Malam</title></programme>
+<programme start="20270102201500 +0000" stop="20270102210000 +0000" channel="SCTV.id@SD"><title lang="id">Sinema Dini Hari</title></programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="SCTV.id@SD"><title lang="id">Barakallah</title></programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="SCTV.id@SD"><title lang="id">Buser</title></programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="SCTV.id@SD"><title lang="id">Liputan 6 Pagi</title></programme>
+<programme start="20270102230000 +0000" stop="20270102233000 +0000" channel="SCTV.id@SD"><title lang="id">Point Of View</title></programme>
+<programme start="20270102233000 +0000" stop="20270103001500 +0000" channel="SCTV.id@SD"><title lang="id">Halo Selebriti</title></programme>
+<programme start="20270103001500 +0000" stop="20270103011500 +0000" channel="SCTV.id@SD"><title lang="id">Pop Up!</title></programme>
+<programme start="20270103011500 +0000" stop="20270103030000 +0000" channel="SCTV.id@SD"><title lang="id">FTV Pagi Spesial</title></programme>
+<programme start="20270103030000 +0000" stop="20270103050000 +0000" channel="SCTV.id@SD"><title lang="id">Film Layar Lebar Spesial Tahun Baru</title></programme>
+<programme start="20270103050000 +0000" stop="20270103053000 +0000" channel="SCTV.id@SD"><title lang="id">Liputan 6 Siang</title></programme>
+<programme start="20270103053000 +0000" stop="20270103073000 +0000" channel="SCTV.id@SD"><title lang="id">Samudra Cinta</title></programme>
+<programme start="20270103073000 +0000" stop="20270103100000 +0000" channel="SCTV.id@SD"><title lang="id">Film Layar Lebar Spesial Tahun Baru</title></programme>
+<programme start="20270103100000 +0000" stop="20270103111500 +0000" channel="SCTV.id@SD"><title lang="id">Cinta Seluas Samudra</title></programme>
+<programme start="20270103111500 +0000" stop="20270103130000 +0000" channel="SCTV.id@SD"><title lang="id">Cahaya Bidadari</title></programme>
+<programme start="20270103130000 +0000" stop="20270103143000 +0000" channel="SCTV.id@SD"><title lang="id">Wajah Cinta Yang Lain</title></programme>
+<programme start="20270103143000 +0000" stop="20270103163000 +0000" channel="SCTV.id@SD"><title lang="id">Kesetiaan</title></programme>
+<programme start="20270103163000 +0000" stop="20270103183000 +0000" channel="SCTV.id@SD"><title lang="id">Man City Vs Spurs - Premier League</title></programme>
 <programme start="20261231171500 +0000" stop="20261231174500 +0000" channel="Trans7.id@SD"><title lang="id">Redaksi Malam</title></programme>
 <programme start="20261231174500 +0000" stop="20261231183000 +0000" channel="Trans7.id@SD"><title lang="id">Sport7</title></programme>
 <programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="Trans7.id@SD"><title lang="id">Best Fishing</title></programme>
@@ -829,25 +908,35 @@
 <programme start="20270102143000 +0000" stop="20270102154500 +0000" channel="Trans7.id@SD"><title lang="id">Lapor Pak!</title></programme>
 <programme start="20270102154500 +0000" stop="20270102163000 +0000" channel="Trans7.id@SD"><title lang="id">The Police</title></programme>
 <programme start="20270102163000 +0000" stop="20270102171500 +0000" channel="Trans7.id@SD"><title lang="id">Misteri Dunia</title></programme>
-<programme start="20261230181500 +0000" stop="20261230190000 +0000" channel="TransTV.id@SD"><title lang="id">Lacak Kriminal</title></programme>
-<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="TransTV.id@SD"><title lang="id">CNN Indonesia Prime News</title></programme>
-<programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="TransTV.id@SD"><title lang="id">Pondok Pak Cus</title></programme>
-<programme start="20261230210000 +0000" stop="20261230214000 +0000" channel="TransTV.id@SD"><title lang="id">86 The Series</title></programme>
-<programme start="20261230214000 +0000" stop="20261230220000 +0000" channel="TransTV.id@SD"><title lang="id">Suara Hati</title></programme>
-<programme start="20261230220000 +0000" stop="20261230233000 +0000" channel="TransTV.id@SD"><title lang="id">Islam Itu Indah</title></programme>
-<programme start="20261230233000 +0000" stop="20261231003000 +0000" channel="TransTV.id@SD"><title lang="id">Insert Pagi</title></programme>
-<programme start="20261231003000 +0000" stop="20261231013000 +0000" channel="TransTV.id@SD"><title lang="id">CNN Indonesia Good Morning</title></programme>
-<programme start="20261231013000 +0000" stop="20261231033000 +0000" channel="TransTV.id@SD"><title lang="id">Pagi-Pagi Ambyar</title></programme>
-<programme start="20261231033000 +0000" stop="20261231053000 +0000" channel="TransTV.id@SD"><title lang="id">Insert</title></programme>
-<programme start="20261231053000 +0000" stop="20261231070000 +0000" channel="TransTV.id@SD"><title lang="id">Brownis - Obrolan Manis</title></programme>
-<programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="TransTV.id@SD"><title lang="id">No Secret</title></programme>
-<programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="TransTV.id@SD"><title lang="id">Insert Today</title></programme>
-<programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="TransTV.id@SD"><title lang="id">CNN Indonesia News Update</title></programme>
-<programme start="20261231093000 +0000" stop="20261231103000 +0000" channel="TransTV.id@SD"><title lang="id">Insert Story</title></programme>
-<programme start="20261231103000 +0000" stop="20261231114500 +0000" channel="TransTV.id@SD"><title lang="id">Bikin Laper</title></programme>
-<programme start="20261231114500 +0000" stop="20261231124500 +0000" channel="TransTV.id@SD"><title lang="id">Kuis Digoda - Digoyang Dangdut</title></programme>
-<programme start="20261231124500 +0000" stop="20261231160000 +0000" channel="TransTV.id@SD"><title lang="id">Bioskop TransTV - Spesial Tahun Baru - The Beekeeper</title></programme>
-<programme start="20261231160000 +0000" stop="20261231165959 +0000" channel="TransTV.id@SD"><title lang="id">Saya, Kamu, Kita Semua Sambut Tahun Baru 2027 Di Jakarta</title></programme>
+<programme start="20270102171500 +0000" stop="20270102174500 +0000" channel="Trans7.id@SD"><title lang="id">Redaksi Malam</title></programme>
+<programme start="20270102174500 +0000" stop="20270102183000 +0000" channel="Trans7.id@SD"><title lang="id">Sport7</title></programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="Trans7.id@SD"><title lang="id">Best Fishing</title></programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="Trans7.id@SD"><title lang="id">Dracin</title></programme>
+<programme start="20270102193000 +0000" stop="20270102201500 +0000" channel="Trans7.id@SD"><title lang="id">On The Spot</title></programme>
+<programme start="20270102201500 +0000" stop="20270102210000 +0000" channel="Trans7.id@SD"><title lang="id">LOL Comediha!</title></programme>
+<programme start="20270102210000 +0000" stop="20270102214500 +0000" channel="Trans7.id@SD"><title lang="id">Apa Kata Dunia</title></programme>
+<programme start="20270102214500 +0000" stop="20270102223000 +0000" channel="Trans7.id@SD"><title lang="id">Pesantrend</title></programme>
+<programme start="20270102223000 +0000" stop="20270102233000 +0000" channel="Trans7.id@SD"><title lang="id">Redaksi Pagi Akhir Pekan</title></programme>
+<programme start="20270102233000 +0000" stop="20270103003000 +0000" channel="Trans7.id@SD"><title lang="id">Spotlite</title></programme>
+<programme start="20270103003000 +0000" stop="20270103013000 +0000" channel="Trans7.id@SD"><title lang="id">Selebrita Pagi On The Weekend</title></programme>
+<programme start="20270103013000 +0000" stop="20270103021500 +0000" channel="Trans7.id@SD"><title lang="id">Bikin Seneng</title></programme>
+<programme start="20270103021500 +0000" stop="20270103031500 +0000" channel="Trans7.id@SD"><title lang="id">Heits Abis</title></programme>
+<programme start="20270103031500 +0000" stop="20270103041500 +0000" channel="Trans7.id@SD"><title lang="id">Obrolan Tiap Waktu</title></programme>
+<programme start="20270103041500 +0000" stop="20270103050000 +0000" channel="Trans7.id@SD"><title lang="id">Enaknya Mantul</title></programme>
+<programme start="20270103050000 +0000" stop="20270103054500 +0000" channel="Trans7.id@SD"><title lang="id">Jejak Petualangan</title></programme>
+<programme start="20270103054500 +0000" stop="20270103063000 +0000" channel="Trans7.id@SD"><title lang="id">The Explorer</title></programme>
+<programme start="20270103063000 +0000" stop="20270103071500 +0000" channel="Trans7.id@SD"><title lang="id">Mancing Mania Strike Back</title></programme>
+<programme start="20270103071500 +0000" stop="20270103081500 +0000" channel="Trans7.id@SD"><title lang="id">Redaksi Akhir Pekan</title></programme>
+<programme start="20270103081500 +0000" stop="20270103090000 +0000" channel="Trans7.id@SD"><title lang="id">Cuan Bos</title></programme>
+<programme start="20270103090000 +0000" stop="20270103100000 +0000" channel="Trans7.id@SD"><title lang="id">Makan Receh</title></programme>
+<programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="Trans7.id@SD"><title lang="id">Selebrita on The Weekend</title></programme>
+<programme start="20270103110000 +0000" stop="20270103113000 +0000" channel="Trans7.id@SD"><title lang="id">Legenda Bertuah</title></programme>
+<programme start="20270103113000 +0000" stop="20270103121500 +0000" channel="Trans7.id@SD"><title lang="id">Secret Story</title></programme>
+<programme start="20270103121500 +0000" stop="20270103130000 +0000" channel="Trans7.id@SD"><title lang="id">POV - Pasti Obrolan Viral</title></programme>
+<programme start="20270103130000 +0000" stop="20270103143000 +0000" channel="Trans7.id@SD"><title lang="id">Arisan</title></programme>
+<programme start="20270103143000 +0000" stop="20270103154500 +0000" channel="Trans7.id@SD"><title lang="id">BTS</title></programme>
+<programme start="20270103154500 +0000" stop="20270103163000 +0000" channel="Trans7.id@SD"><title lang="id">The Police</title></programme>
+<programme start="20270103163000 +0000" stop="20270103181500 +0000" channel="Trans7.id@SD"><title lang="id">Theater</title></programme>
 <programme start="20261231173000 +0000" stop="20261231190000 +0000" channel="TransTV.id@SD"><title lang="id">Bioskop TransTV - Hard Kill</title></programme>
 <programme start="20261231190000 +0000" stop="20261231193000 +0000" channel="TransTV.id@SD"><title lang="id">Lacak Kriminal</title></programme>
 <programme start="20261231193000 +0000" stop="20261231203000 +0000" channel="TransTV.id@SD"><title lang="id">CNN Indonesia Prime News</title></programme>
@@ -889,25 +978,28 @@
 <programme start="20270102120000 +0000" stop="20270102133000 +0000" channel="TransTV.id@SD"><title lang="id">Kejora Show</title></programme>
 <programme start="20270102133000 +0000" stop="20270102153000 +0000" channel="TransTV.id@SD"><title lang="id">Bioskop TransTV</title></programme>
 <programme start="20270102153000 +0000" stop="20270102173000 +0000" channel="TransTV.id@SD"><title lang="id">Bioskop TransTV</title></programme>
-<programme start="20261230172000 +0000" stop="20261230183000 +0000" channel="tvNAsia.hk@SD"><title lang="id">The Practical Guide to Love</title></programme>
-<programme start="20261230183000 +0000" stop="20261230185000 +0000" channel="tvNAsia.hk@SD"><title lang="id">You Can Cook With Sam Kim</title></programme>
-<programme start="20261230185000 +0000" stop="20261230191000 +0000" channel="tvNAsia.hk@SD"><title lang="id">You Can Cook With Sam Kim</title></programme>
-<programme start="20261230191000 +0000" stop="20261230203000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Happy Anding</title></programme>
-<programme start="20261230203000 +0000" stop="20261230220000 +0000" channel="tvNAsia.hk@SD"><title lang="id">The Village Barber 2</title></programme>
-<programme start="20261230220000 +0000" stop="20261230235000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Europe Outside Your Tent: Romantic Italy</title></programme>
-<programme start="20261230235000 +0000" stop="20261231002000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Hong Kong Unlocked</title></programme>
-<programme start="20261231002000 +0000" stop="20261231005000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Hong Kong Unlocked</title></programme>
-<programme start="20261231005000 +0000" stop="20261231024500 +0000" channel="tvNAsia.hk@SD"><title lang="id">World Dice Tour 4</title></programme>
-<programme start="20261231024500 +0000" stop="20261231040000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Happy Anding</title></programme>
-<programme start="20261231040000 +0000" stop="20261231055500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Fresh off the Sea 3</title></programme>
-<programme start="20261231055500 +0000" stop="20261231074000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Fresh off the Sea 3</title></programme>
-<programme start="20261231074000 +0000" stop="20261231094000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Fresh off the Sea 3</title></programme>
-<programme start="20261231094000 +0000" stop="20261231114000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Fresh off the Sea 3</title></programme>
-<programme start="20261231114000 +0000" stop="20261231120000 +0000" channel="tvNAsia.hk@SD"><title lang="id">You Can Cook With Sam Kim</title></programme>
-<programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Walking Through The Village</title></programme>
-<programme start="20261231130000 +0000" stop="20261231143000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Signal</title></programme>
-<programme start="20261231143000 +0000" stop="20261231162000 +0000" channel="tvNAsia.hk@SD"><title lang="id">World Dice Tour 4</title></programme>
-<programme start="20261231162000 +0000" stop="20261231165959 +0000" channel="tvNAsia.hk@SD"><title lang="id">Happy Anding</title></programme>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="TransTV.id@SD"><title lang="id">CNN Sport</title></programme>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="TransTV.id@SD"><title lang="id">Lacak Kriminal</title></programme>
+<programme start="20270102183000 +0000" stop="20270102193000 +0000" channel="TransTV.id@SD"><title lang="id">CNN Indonesia Prime News</title></programme>
+<programme start="20270102193000 +0000" stop="20270102203000 +0000" channel="TransTV.id@SD"><title lang="id">Berchandya</title></programme>
+<programme start="20270102203000 +0000" stop="20270102214000 +0000" channel="TransTV.id@SD"><title lang="id">Bo Bo Ho</title></programme>
+<programme start="20270102214000 +0000" stop="20270102220000 +0000" channel="TransTV.id@SD"><title lang="id">Perjalanan Tiga Wanita</title></programme>
+<programme start="20270102220000 +0000" stop="20270102233000 +0000" channel="TransTV.id@SD"><title lang="id">Islam Itu Indah</title></programme>
+<programme start="20270102233000 +0000" stop="20270103003000 +0000" channel="TransTV.id@SD"><title lang="id">Insert Pagi</title></programme>
+<programme start="20270103003000 +0000" stop="20270103020000 +0000" channel="TransTV.id@SD"><title lang="id">Kajian Hati</title></programme>
+<programme start="20270103020000 +0000" stop="20270103030000 +0000" channel="TransTV.id@SD"><title lang="id">Arjuna Mencari Cinta</title></programme>
+<programme start="20270103030000 +0000" stop="20270103043000 +0000" channel="TransTV.id@SD"><title lang="id">Ambyar In Weekend</title></programme>
+<programme start="20270103043000 +0000" stop="20270103053000 +0000" channel="TransTV.id@SD"><title lang="id">Insert</title></programme>
+<programme start="20270103053000 +0000" stop="20270103063000 +0000" channel="TransTV.id@SD"><title lang="id">The Little Talkchow</title></programme>
+<programme start="20270103063000 +0000" stop="20270103070000 +0000" channel="TransTV.id@SD"><title lang="id">Masak Anti Ribet</title></programme>
+<programme start="20270103070000 +0000" stop="20270103080000 +0000" channel="TransTV.id@SD"><title lang="id">Tanah Air Beta</title></programme>
+<programme start="20270103080000 +0000" stop="20270103090000 +0000" channel="TransTV.id@SD"><title lang="id">Insert Investigasi</title></programme>
+<programme start="20270103090000 +0000" stop="20270103100000 +0000" channel="TransTV.id@SD"><title lang="id">King Hura Hura</title></programme>
+<programme start="20270103100000 +0000" stop="20270103110000 +0000" channel="TransTV.id@SD"><title lang="id">Bikin Laper</title></programme>
+<programme start="20270103110000 +0000" stop="20270103120000 +0000" channel="TransTV.id@SD"><title lang="id">Insert Story</title></programme>
+<programme start="20270103120000 +0000" stop="20270103133000 +0000" channel="TransTV.id@SD"><title lang="id">Kejora Show</title></programme>
+<programme start="20270103133000 +0000" stop="20270103153000 +0000" channel="TransTV.id@SD"><title lang="id">Bioskop TransTV</title></programme>
+<programme start="20270103153000 +0000" stop="20270103173000 +0000" channel="TransTV.id@SD"><title lang="id">Bioskop TransTV</title></programme>
 <programme start="20261231175000 +0000" stop="20261231191000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Happy Anding</title></programme>
 <programme start="20261231191000 +0000" stop="20261231203500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Signal</title></programme>
 <programme start="20261231203500 +0000" stop="20261231220000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Date My Friend</title></programme>
@@ -941,7 +1033,23 @@
 <programme start="20270102131500 +0000" stop="20270102144500 +0000" channel="tvNAsia.hk@SD"><title lang="id">The Village Barber 2</title></programme>
 <programme start="20270102144500 +0000" stop="20270102163500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Just Human Friends</title></programme>
 <programme start="20270102163500 +0000" stop="20270102175500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Date My Friend</title></programme>
-<programme start="20261231155500 +0000" stop="20261231180000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">The Man From Nowhere</title></programme>
+<programme start="20270102175500 +0000" stop="20270102200500 +0000" channel="tvNAsia.hk@SD"><title lang="id">World Dice Tour 4</title></programme>
+<programme start="20270102200500 +0000" stop="20270102220000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Europe Outside Your Tent: Romantic Italy</title></programme>
+<programme start="20270102220000 +0000" stop="20270102222500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Hong Kong Unlocked</title></programme>
+<programme start="20270102222500 +0000" stop="20270102225000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Hong Kong Unlocked</title></programme>
+<programme start="20270102225000 +0000" stop="20270103001500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Signal</title></programme>
+<programme start="20270103001500 +0000" stop="20270103013000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Signal</title></programme>
+<programme start="20270103013000 +0000" stop="20270103030000 +0000" channel="tvNAsia.hk@SD"><title lang="id">The Village Barber 2</title></programme>
+<programme start="20270103030000 +0000" stop="20270103043000 +0000" channel="tvNAsia.hk@SD"><title lang="id">The Village Barber 2</title></programme>
+<programme start="20270103043000 +0000" stop="20270103054500 +0000" channel="tvNAsia.hk@SD"><title lang="id">The Great Escape: Urban Legends</title></programme>
+<programme start="20270103054500 +0000" stop="20270103070000 +0000" channel="tvNAsia.hk@SD"><title lang="id">The Great Escape: Urban Legends</title></programme>
+<programme start="20270103070000 +0000" stop="20270103073000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Hong Kong Unlocked</title></programme>
+<programme start="20270103073000 +0000" stop="20270103094000 +0000" channel="tvNAsia.hk@SD"><title lang="id">World Dice Tour 4</title></programme>
+<programme start="20270103094000 +0000" stop="20270103113000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Just Human Friends</title></programme>
+<programme start="20270103113000 +0000" stop="20270103131500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Fresh off the Sea 2</title></programme>
+<programme start="20270103131500 +0000" stop="20270103142500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Happy Anding</title></programme>
+<programme start="20270103142500 +0000" stop="20270103154500 +0000" channel="tvNAsia.hk@SD"><title lang="id">Happy Anding</title></programme>
+<programme start="20270103154500 +0000" stop="20270103171000 +0000" channel="tvNAsia.hk@SD"><title lang="id">Signal</title></programme>
 <programme start="20261231180000 +0000" stop="20261231200000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Homme Fatale</title></programme>
 <programme start="20261231200000 +0000" stop="20261231215500 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">A Millionaire&apos;s First Love</title></programme>
 <programme start="20261231215500 +0000" stop="20270101002000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Emergency Declaration</title></programme>
@@ -966,4 +1074,17 @@
 <programme start="20270102120000 +0000" stop="20270102140000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Omniscient Reader: The Prophecy</title></programme>
 <programme start="20270102140000 +0000" stop="20270102153000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Sister</title></programme>
 <programme start="20270102153000 +0000" stop="20270102172500 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Collectors</title></programme>
+<programme start="20270102172500 +0000" stop="20270102192000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Peninsula</title></programme>
+<programme start="20270102192000 +0000" stop="20270102211500 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">My Worst Neighbor</title></programme>
+<programme start="20270102211500 +0000" stop="20270102230000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Return Of The Mafia</title></programme>
+<programme start="20270102230000 +0000" stop="20270103012000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Decision To Leave</title></programme>
+<programme start="20270103012000 +0000" stop="20270103025000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Joseon Chefs</title></programme>
+<programme start="20270103025000 +0000" stop="20270103043500 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Boss</title></programme>
+<programme start="20270103043500 +0000" stop="20270103063000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Double Patty</title></programme>
+<programme start="20270103063000 +0000" stop="20270103084000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">The Man From Nowhere</title></programme>
+<programme start="20270103084000 +0000" stop="20270103101500 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Sister</title></programme>
+<programme start="20270103101500 +0000" stop="20270103121000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Hitman: Agent Jun</title></programme>
+<programme start="20270103121000 +0000" stop="20270103140000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">Midnight Runners</title></programme>
+<programme start="20270103140000 +0000" stop="20270103154000 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">My Lovely Angel</title></programme>
+<programme start="20270103154000 +0000" stop="20270103172500 +0000" channel="tvNMoviesAsia.hk@SD"><title lang="id">The Roundup: No Way Out</title></programme>
 </tv>
